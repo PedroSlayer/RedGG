@@ -1,0 +1,13 @@
+build/
+dist/
+libs/
+out/
+target/
+.gradle/
+*.jar
+*.class
+*.db
+*.db-wal
+*.db-shm
+*.zip
+*.log

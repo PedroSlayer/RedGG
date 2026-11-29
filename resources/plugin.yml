@@ -1,0 +1,16 @@
+name: RedGG
+version: 1.0.0
+main: com.rednetwork.gg.paper.RedGGPaperPlugin
+api-version: "1.21"
+description: Integracao Paper (bridge) do RedGG com o Velocity para cards da CentralCart e sistema global de GG.
+author: Red Network
+
+commands:
+  redgg:
+    description: Comandos do RedGG (teste, disparo, creditos, reload e status)
+    aliases: [rgg]
+
+permissions:
+  redgg.admin:
+    description: Permite testar, disparar e recarregar o RedGG
+    default: op

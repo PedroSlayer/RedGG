@@ -1,0 +1,8 @@
+{
+  "id": "redgg",
+  "name": "RedGG",
+  "version": "1.0.0",
+  "description": "Card global de compras da CentralCart com head 8x8 no chat e sistema de GG com recompensas em toda a rede.",
+  "authors": ["Red Network"],
+  "main": "com.rednetwork.gg.RedGGPlugin"
+}
